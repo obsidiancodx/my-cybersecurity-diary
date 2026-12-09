@@ -4,7 +4,7 @@ A public diary of my journey into cybersecurity. I use this repo to document wha
 
 ## About
 
-I'm a self-taught developer building a foundation in cybersecurity alongside software engineering, with the goal of pursuing a B.Tech in Computer Science with a Cybersecurity specialization. This repo is my record of that learning: written in my own words, committed as I go, with the history showing how I grow over time.
+I'm a self-taught developer building a foundation in cybersecurity alongside software engineering(Backend). This repo is my record of that learning: written in my own words, committed as I go, with the history showing how I grow over time.
 
 ## What you'll find here
 

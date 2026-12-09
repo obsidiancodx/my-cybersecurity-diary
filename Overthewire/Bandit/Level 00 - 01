@@ -1,0 +1,8 @@
+Goal:
+- get password from an file in the home directory named readme
+
+How I solved:
+- Using the find command to find the file
+- Then, usinng the cat command to open the file
+
+opening the file and gettig the password - cat readme

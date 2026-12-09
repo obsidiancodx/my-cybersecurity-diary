@@ -1,1 +1,12 @@
+GOAL:
+- Connecting to host: bandit.labs.overthewire.org on port 2220 using ssh
 
+Learning:
+- Using ssh to connect to different remote servers
+
+What I tried:
+- using web to connect. but it didn't work out
+
+How I solved it:
+- Using the Linux terminal to connect to a remote server with ssh
+- ssh -p bandit0@bandit.labs.overthewire.org

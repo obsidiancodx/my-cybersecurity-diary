@@ -1,0 +1,26 @@
+GOAL:
+- Connecting to host: bandit.labs.overthewire.org on port 2220 using ssh
+
+Learning:
+- Using ssh to connect to different remote servers
+
+What I tried:
+- I tried to connect to the host using an web browser, but id didn't worked.
+
+How I solved it:
+- Using the Linux terminal to connect to a remote server with ssh
+- ssh -p 2220 bandit0@bandit.labs.overthewire.org
+
+After successful logging the welcome page was:
+
+     _                     _ _ _
+                        | |__   __ _ _ __   __| (_) |_
+                        | '_ \ / _` | '_ \ / _` | | __|
+                        | |_) | (_| | | | | (_| | | |_
+                        |_.__/ \__,_|_| |_|\__,_|_|\__|
+
+
+                      This is an OverTheWire game server.
+            More information on http://www.overthewire.org/wargames
+
+backend: gibson-1

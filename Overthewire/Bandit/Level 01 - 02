@@ -1,0 +1,7 @@
+Goal:
+- Opening a file named "-" and getting the password
+
+Approach:
+- I tried opening the file with "cat -" but "-" is treated as a flag in linux terminal. So, I searched online for solutions and among many options I choose using "./" as a prefix. Doing so will the shell will understand not read "-" as a flag.
+
+cat ./-
